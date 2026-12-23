@@ -6,6 +6,31 @@ title: Homepage
 
 Welcome to my homepage! I received my PhD from Nanjing University in June 2024. From September 2024 to August 2026, I was a Postdoctoral Fellow at CUHK. Since September 2026, I have been a Research Assistant Professor at PolyU. 
 
+
+<style>
+.profile-photo {
+    float: right;
+    width: 280px;
+    height: auto;
+    margin: 5px 0 15px 30px;
+    border-radius: 5px;
+}
+
+@media screen and (max-width: 600px) {
+    .profile-photo {
+        float: none;
+        display: block;
+        width: 75%;
+        max-width: 280px;
+        margin: 20px auto;
+    }
+}
+</style>
+
+<img src="assets/images/lmx.jpg"
+     alt="Mingxiang Li"
+     class="profile-photo">
+
 ## Email
 - mingxiang.li@polyu.edu.hk
 
@@ -15,6 +40,7 @@ Welcome to my homepage! I received my PhD from Nanjing University in June 2024. 
 
 - [Orcid](https://orcid.org/0000-0002-6565-9864)
  
+<div style="clear: both;"></div>
 
 ## Employment 
 - The Hong Kong Polytechnic University, Sep.2 2026-Current,  Research Assistant Professor
