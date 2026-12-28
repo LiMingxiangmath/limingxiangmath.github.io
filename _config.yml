@@ -1,6 +1,33 @@
-title: Mingxiang Li(李明翔)
-description: Academic homepage of Mingxiang Li
-markdown: kramdown
-kramdown:
-  math_engine: mathjax
+title: "Mingxiang Li (李明翔)"
+description: "Research Assistant Professor at The Hong Kong Polytechnic University. Geometric Analysis, Conformal Geometry and Nonlinear Elliptic PDEs."
+
+url: "https://limingxiangmath.github.io"
+baseurl: ""
+
+author: "Mingxiang Li"
+email: "mingxiang.li@polyu.edu.hk"
+
+lang: en
+
+# Theme
 theme: minima
+
+# Markdown
+markdown: kramdown
+
+kramdown:
+  input: GFM
+  math_engine: mathjax
+  syntax_highlighter: rouge
+  hard_wrap: false
+  smart_quotes: lsquo,rsquo,ldquo,rdquo
+
+# Navigation
+header_pages:
+  - index.md
+  - about.md
+  - talks.md
+  - teaching.md
+
+# Permalinks
+permalink: pretty
