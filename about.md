@@ -9,7 +9,7 @@ permalink: /about/
 - 12 September 1996
 - Lianshui (涟水), Jiangsu, China
 
-![Mingxiang Li](assets/images/lmx.jpg "Mingxiang Li"){: width="200" .profile-photo}
+![Mingxiang Li](assets/images/picture.jpg "Mingxiang Li"){: width="200" .profile-photo}
 
 ## Contact
 
