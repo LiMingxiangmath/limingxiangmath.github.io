@@ -48,8 +48,4 @@ permalink: /talks/
 - Geometric Analysis Seminar, Korea Institute for Advanced Study (KIAS), online — November 2022.
 - Peking and Nanjing Geometric Seminar, Nanjing — August 2022.
 
--  Geometric analysis Conference of NJU and  SJTU, Nanjing, Oct. 21, 2023.
--   Geometric analysis seminar of  Zhejiang University, Hangzhou, Oct. 10, 2023.					
--   2023 Xiamen Differential Geometry conference, Xiamen University, Fujian,  Sep. 23, 2023.
--  Geometric Analysis Seminar of KIAS, online, Nov. 2022.				
--  Peking and  Nanjing Geometric seminar,  Nanjing,  Aug.  2022. 
+
