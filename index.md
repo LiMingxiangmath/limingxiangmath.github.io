@@ -473,7 +473,7 @@ on complete Riemannian manifolds.
    [arXiv:2510.06613](https://arxiv.org/abs/2510.06613)
    <span class="note">Submitted to a Chinese-language journal. See also the <a class="plain-link" href="https://github.com/openai/math/blob/main/preprints/The-Subcritical-Henon-Lane-Emden-Conjecture-September-24-2026/paper.pdf">subsequent preprint by OpenAI</a>.</span>
 
-1. On geometry of <span class="math"><i>Q</i><sub>2<i>k</i></sub><sup><i>g</i></sup></span>-curvature.
+1. On geometry of <span class="math"><i>Q</i><sub><i>g</i></sub><sup>(2<i>k</i>)</sup></span>-curvature.
    <span class="authors">With Juncheng Wei and Xingwang Xu.</span>
    [arXiv:2506.20165](https://arxiv.org/abs/2506.20165)
 
